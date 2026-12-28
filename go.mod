@@ -244,3 +244,5 @@ replace (
 	// NOTE: https://github.com/cosmos/cosmos-sdk/pull/14952
 	github.com/syndtr/goleveldb => github.com/syndtr/goleveldb v1.0.1-0.20210819022825-2ae1ddf74ef7
 )
+
+replace golang.org/x/crypto v0.35.0 => patch.socket.dev/gopatch/605ad2db-eaac-4e13-bced-cd817c3788c9 v0.35.0-socketpatch.1
